@@ -1,0 +1,4 @@
+WEB APP URLS:
+https://app-yraoof-dev-6lrx3c5x74nj2.azurewebsites.net
+https://app-yraoof-test-6lrx3c5x74nj2.azurewebsites.net
+https://app-yraoof-prod-6lrx3c5x74nj2.azurewebsites.net
